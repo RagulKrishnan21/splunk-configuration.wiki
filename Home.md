@@ -1,3 +1,46 @@
+**Steps to Install and Configure Splunk**
+***
+
+1.First of all install Splunk Enterprise on your host OS can be windows, kali Linux , Mac
+
+2.After Installing setup with Username and Password in Splunk Enterprise
+
+![image](https://github.com/RagulKrishnan21/splunk-configuration/assets/140303514/57ed489e-fd34-423f-9fd6-c74560e8cb5f)
+
+3.Go into Settings and Configure the universal forwarder to send data to the Splunk Enterprise indexer by adding a new receiving port as 9997
+
+![image](https://github.com/RagulKrishnan21/splunk-configuration/assets/140303514/50808aac-e47d-4290-9b82-e013f1b22d42)
+
+4.Now Start Installing Universal Forwarder in the system where you usually attack in my case I have done in kali Linux
+
+![image](https://github.com/RagulKrishnan21/splunk-configuration/assets/140303514/74f72cf4-4587-4ad8-b721-ba0c17023608)
+
+5.Now start with accepting license and set up username and Password
+
+![image](https://github.com/RagulKrishnan21/splunk-configuration/assets/140303514/cc3fb843-d698-4946-a6e8-f8c2febd22a4)
+
+6.Now Configure with 2 parameters
+
+./splunk add forward-server :9997
+
+./splunk set deploy-poll : (This you have to enable on Universal Forwarder where host ipaddress will be of the system on which universal forwarder is downloaded and management port no. you have to specify)
+
+![image](https://github.com/RagulKrishnan21/splunk-configuration/assets/140303514/01e5ff59-0991-4b16-afac-1d9793833316)
+
+7.We have to write a command what to monitor
+
+![image](https://github.com/RagulKrishnan21/splunk-configuration/assets/140303514/851022c6-ad90-41b2-befb-15b811ca56b1)
+
+8.Now restart the splunk
+
+![image](https://github.com/RagulKrishnan21/splunk-configuration/assets/140303514/05ca9d37-c11a-4888-a4ed-4945b7ba232f)
+
+9.Realtime Logs on SIEM Tool:
+
+![image](https://github.com/RagulKrishnan21/splunk-configuration/assets/140303514/3af0c4df-89d4-4bfc-b206-e088561f1519)
+
+
+
 **Usage of SIEM Tool**
 
 * Log Analysis
